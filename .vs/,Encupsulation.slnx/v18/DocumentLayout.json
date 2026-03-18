@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\acces modifires,encupsulation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|solutionrelative:acces modifires,encupsulation\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\acces modifires,encupsulation\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|solutionrelative:acces modifires,encupsulation\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\acces modifires,encupsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|solutionrelative:acces modifires,encupsulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\acces modifires,encupsulation\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|solutionrelative:acces modifires,encupsulation\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77AB3D2D-CB1E-488F-BDB7-C90A151383CE}|Domain\\Domain.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\domain\\ndrive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77AB3D2D-CB1E-488F-BDB7-C90A151383CE}|Domain\\Domain.csproj|solutionrelative:domain\\ndrive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77AB3D2D-CB1E-488F-BDB7-C90A151383CE}|Domain\\Domain.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\domain\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77AB3D2D-CB1E-488F-BDB7-C90A151383CE}|Domain\\Domain.csproj|solutionrelative:domain\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|c:\\users\\ezetq\\source\\repos\\,encupsulation\\acces modifires,encupsulation\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D54CE11-0069-99E3-3FBD-82953410D7A3}|Acces Modifires,Encupsulation\\Acces Modifires,Encupsulation.csproj|solutionrelative:acces modifires,encupsulation\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NDrive.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Domain\\NDrive.cs",
+              "RelativeDocumentMoniker": "Domain\\NDrive.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Domain\\NDrive.cs",
+              "RelativeToolTip": "Domain\\NDrive.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:40:07.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Work.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Domain\\Work.cs",
+              "RelativeDocumentMoniker": "Domain\\Work.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Domain\\Work.cs",
+              "RelativeToolTip": "Domain\\Work.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:28:25.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Test.cs",
+              "RelativeDocumentMoniker": "Acces Modifires,Encupsulation\\Test.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Test.cs",
+              "RelativeToolTip": "Acces Modifires,Encupsulation\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:23:19.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Acces Modifires,Encupsulation\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Car.cs",
+              "RelativeToolTip": "Acces Modifires,Encupsulation\\Models\\Car.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T06:20:36.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Acces Modifires,Encupsulation\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Student.cs",
+              "RelativeToolTip": "Acces Modifires,Encupsulation\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:47:21.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Acces Modifires,Encupsulation\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Models\\Person.cs",
+              "RelativeToolTip": "Acces Modifires,Encupsulation\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:46:51.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Program.cs",
+              "RelativeDocumentMoniker": "Acces Modifires,Encupsulation\\Program.cs",
+              "ToolTip": "C:\\Users\\ezetq\\source\\repos\\,Encupsulation\\Acces Modifires,Encupsulation\\Program.cs",
+              "RelativeToolTip": "Acces Modifires,Encupsulation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:45:12.507Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
